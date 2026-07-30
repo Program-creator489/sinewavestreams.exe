@@ -12,7 +12,7 @@ DWORD WINAPI sinewave1(LPVOID lpParam) {
 		for (float i = 0; i < sw + sh; i += 0.99f) {
 			int a = sin(angle) * 20;
 			BitBlt(hdc, i, 0, 1, sh, hdc, i, a, SRCCOPY);
-			angle += M_PI / 1;
+			angle += M_PI / 5;
 			DeleteObject(&a); DeleteObject(&i);
 		}
 		ReleaseDC(wnd, hdc);
